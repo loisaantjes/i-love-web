@@ -1,0 +1,15 @@
+body {
+    background-color: rebeccapurple;
+    
+}
+input:valid {
+    background-color: rgb(47, 255, 0);
+} 
+
+.aanmelden-nieuwsbrief input:user-invalid {
+    background-color: red;
+}
+
+.aanmelden-nieuwsbrief input:user-valid {
+    background-color: green;
+}
